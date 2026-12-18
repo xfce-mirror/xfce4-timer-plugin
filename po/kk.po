@@ -43,12 +43,12 @@ msgstr " (Кідіртілді)"
 msgid ""
 "Beeep! :) \n"
 "Time is up for the alarm %s."
-msgstr "Бип! :) \n%s дабылының уақыты аяқталды."
+msgstr "Бип! :) \n«%s» дабылының уақыты аяқталды."
 
 #: panel-plugin/xfcetimer.c:222
 #, c-format
 msgid "Timer %s"
-msgstr "%s таймері"
+msgstr "«%s» таймері"
 
 #: panel-plugin/xfcetimer.c:231 panel-plugin/xfcetimer.c:1616
 msgid "Close"
@@ -142,7 +142,7 @@ msgstr "Орындалатын команда:"
 
 #: panel-plugin/xfcetimer.c:935
 msgid "Alarm to run:"
-msgstr "Орындалатын дабыл:"
+msgstr "Іске қосылатын дабыл:"
 
 #. add alarm autostart check button
 #: panel-plugin/xfcetimer.c:962
@@ -167,13 +167,13 @@ msgstr "Таймер опциялары"
 
 #: panel-plugin/xfcetimer.c:1653
 msgid "Timer name"
-msgstr "Таймер аты"
+msgstr "Таймер атауы"
 
 #: panel-plugin/xfcetimer.c:1658
 msgid ""
 "Countdown period /\n"
 "Alarm time"
-msgstr "Кері санау кезеңі /\nДабыл уақыты"
+msgstr "Кері санау ұзақтығы /\nДабыл уақыты"
 
 #: panel-plugin/xfcetimer.c:1661
 msgid "Alarm command"
@@ -206,11 +206,11 @@ msgstr "Дабыл командасы орнатылса, ескертуді к�
 #. Default alarm command config
 #: panel-plugin/xfcetimer.c:1737
 msgid "Use a default alarm command"
-msgstr "Әдепкі дабыл командасын қолдану"
+msgstr "Бастапқы дабыл командасын қолдану"
 
 #: panel-plugin/xfcetimer.c:1746
 msgid "Default command: "
-msgstr "Әдепкі команда: "
+msgstr "Бастапқы команда: "
 
 #. Alarm repetitions config
 #: panel-plugin/xfcetimer.c:1763
@@ -231,7 +231,7 @@ msgstr "Таймер плагині туралы"
 
 #: panel-plugin/xfcetimer.c:1850
 msgid "A plugin to define countdown timers or alarms at given times."
-msgstr "Кері санау таймерлерін немесе белгіленген уақыттағы дабылдарды анықтауға арналған плагин."
+msgstr "Кері санау таймерлерін немесе белгіленген уақытқа дабыл орнатуға арналған плагин."
 
 #: panel-plugin/xfce4-timer-plugin.desktop.in:5
 msgid "Xfce4 Timer"
