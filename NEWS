@@ -1,3 +1,37 @@
+1.8.1 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- Add timer restart menu item
+- Use xfce_panel_gtk_show_about_dialog if available
+- Fix non-atomic writing operation
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix signal_canonical_name
+- build: Bump min required versions
+- I18n: Update po/LINGUAS list
+- Fix string leak in repeat_alarm
+- Remove extra space from "Don't display a warning..." string
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- icons: Add more sizes for xfce4-timer-plugin.png
+- README.md: Add uninstall info
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Albanian, Arabic, Basque, Belarusian, Bulgarian, Catalan, Chinese
+  (China), Chinese (Taiwan), Croatian, Czech, Danish, Dutch, Eastern
+  Armenian, English (Australia), English (Canada), English (United
+  Kingdom), Estonian, Finnish, French, Galician, Georgian, German,
+  Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Occitan (post 1500), Persian (Iran), Polish,
+  Portuguese, Portuguese (Brazil), Romanian, Russian, Serbian, Slovak,
+  Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, Uyghur,
+  Vietnamese
+
 1.8.0 (2025-05-20)
 =====
 Meson has been added as a build system in this release, and the
